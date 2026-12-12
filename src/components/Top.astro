@@ -1,0 +1,163 @@
+<section id="top" class="section top-hero">
+    <div class="container">
+        <div class="top-heading">
+            <h2>『日本の鉄道を、支える、繋ぐ、<span class="future-word">未来</span>を創る』</h2>
+        </div>
+        <div class="top-text">
+            <p>
+                私たち横浜TLC合同会社は、日本の動脈である鉄道の安全を支える<br class="wide-break">電車線工事のプロフェッショナル集団です。
+            </p>
+            <p>
+                日常の移動を裏側から支える「誇り」を胸に<br class="wide-break">これからも高度な技術力でお客様の期待に応え<br class="wide-break">安心・安全な鉄道インフラの未来に貢献してまいります。
+            </p>
+        </div>
+    </div>
+    <div class="top-actions">
+        <a class="top-button top-button-primary" href="#Description">
+            仕事内容を見る
+            <span aria-hidden="true">→</span>
+        </a>
+        <a class="top-button top-button-secondary" href="#Recruitment">
+            採用情報を見る
+            <span aria-hidden="true">→</span>
+        </a>
+    </div>
+</section>
+
+<style>
+.top-hero {
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: clamp(2rem, 8vh, 5.5rem) 0;
+    background:
+        linear-gradient(
+        rgb(248, 248, 248),
+        rgba(248, 248, 248, 0.8)
+        ),
+        url("/image/top/top.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(3rem, 8vh, 5rem);
+}
+
+.top-heading {
+    margin-bottom: clamp(1rem, 3vh, 1.5rem);
+}
+
+.top-hero > .container,
+.top-actions {
+    flex: 0 0 auto;
+}
+
+.top-heading h2 {
+    font-size: clamp(1.5rem, 3vw, 2.4rem);
+    color: #1f2937;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.future-word {
+    color: #215F9A;
+}
+
+.top-text {
+    font-weight: 400;
+    font-size: clamp(1.05rem, 1.7vw, 1.45rem);
+    line-height: 1.8;
+    color: #4b5563;
+    display: grid;
+    gap: clamp(1rem, 2.5vh, 1.5rem);
+    text-align: center;
+}
+
+.top-text p {
+    margin: 0;
+}
+
+.top-actions {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+.top-button {
+    display: inline-flex;
+    box-sizing: border-box;
+    min-height: 3.5rem;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 0.9rem 1.4rem;
+    border: 1px solid #215f9a;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.top-button:hover {
+    transform: translateY(-2px);
+}
+
+.top-button:focus-visible {
+    outline: 3px solid #61ccf4;
+    outline-offset: 3px;
+}
+
+.top-button-primary {
+    background: #215f9a;
+    color: #ffffff;
+}
+
+.top-button-primary:hover {
+    background: #174c7d;
+}
+
+.top-button-secondary {
+    background: #ffffff;
+    color: #215f9a;
+}
+
+.top-button-secondary:hover {
+    background: #eef8fc;
+}
+
+@media (max-width: 640px) {
+    .top-text .wide-break {
+        display: none;
+    }
+
+    .top-hero {
+        justify-content: center;
+        padding-top: calc(76px + clamp(1rem, 4vh, 2rem));
+        padding-bottom: clamp(1rem, 4vh, 2rem);
+    }
+
+    .top-hero > .container {
+        margin-block: auto;
+    }
+
+    .top-actions {
+        flex-direction: column;
+        align-self: stretch;
+        align-items: flex-end;
+        width: auto;
+        margin: 0 clamp(1rem, 4vw, 1.5rem);
+        gap: 0.5rem;
+    }
+
+    .top-button {
+        min-height: 3rem;
+        padding: 0.7rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+</style>

@@ -1,0 +1,101 @@
+---
+import ImageGallery from "./ImageGallery.astro";
+import ToggleItem from "./ToggleItem.astro";
+
+const missionImages = [
+    "/image/mission/R_Mission1.jpg",
+    "/image/mission/R_Mission2.jpg",
+    "/image/mission/R_Mission3.jpg",
+    "/image/mission/R_Mission4.jpg",
+    "/image/mission/R_Mission5.jpg",
+    "/image/mission/R_Mission6.jpg",
+    "/image/mission/R_Mission7.jpg",
+    "/image/mission/R_Mission8.jpg",
+    "/image/mission/R_Mission9.jpg",
+    "/image/mission/R_Mission10.jpg",
+];
+---
+
+<section id="mission" class="section section-mission">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label"><span class="section-label-initial">M</span>ission</p>
+            <h2>経営理念</h2>
+        </div>
+        <article class="content-card mission-intro-card">
+            <p class="section-text">
+                横浜TLC合同会社には、大切にしている経営理念があります。<br>
+                それが『楽しく！格好よく！』です。<br>
+                鉄道インフラを支える電車線工事は、責任が大きく、決して楽な仕事ではありません。<br>
+                だからこそ私たちは、この理念を胸に、どこよりも誇り高く、<br>
+                魅力的なチームであり続けることを目指しています。<br>
+            </p>
+        </article>
+        <div class="mission-items">
+            <ToggleItem id="mission-detail-1" title="1.『楽しく』ー強い絆で結ばれた最高のチームワーク">
+                <p class="section-text">
+                    危険が伴う夜間工事だからこそ、現場の信頼関係と風通しの良さは何よりも重要です。<br>
+                    私たちは、社歴や年齢に関係なく、誰もが自分の意見を言い合える暖かい環境づくりを大切にしています。<br>
+                    お互いをリスペクトし、仕事のやりがいを共有し、時には冗談を言い合える。<br>
+                    そんな「楽しさ」があるからこそ、厳しい現場でも全員で笑顔で乗り越えることができ、それが圧倒的な「無事故」という結果に繋がっています。<br>
+                </p>
+            </ToggleItem>
+            <ToggleItem id="mission-detail-2" title="2.『格好よく』ープロフェッショナルとしての圧倒的な誇り">
+                <p class="section-text">
+                    私たちが向き合うのは、人々の生活を乗せて走る電車の「命」である電気設備です。<br>
+                    終電後の限られた時間の中で、特殊な技術とチームワークを駆使し、一寸の狂いもなく架線を張り替える。<br>
+                    翌朝、何事もなかったかのように走り出す電車を見送る瞬間は、まさに「格好いい職人」そのものです。<br>
+                    妥協のない高い技術力と、誰もが安心して暮らせる社会を守る責任感。<br>
+                    それが私たちの「格好よさ」の原点です。
+                </p>
+            </ToggleItem>
+        </div>
+        <article class="content-card mission-conclusion">
+            <p class="section-text">
+                堅苦しいだけの現場はいらない。<br>
+                私たちは、技術と心の両面から、これからの鉄道インフラの未来を明るく照らし続けます。
+            </p>
+        </article>
+        <ImageGallery images={missionImages} alt="経営理念の写真" fit="contain" interaction="controls-wheel" showArrows />
+    </div>
+</section>
+
+<style>
+.mission-text {
+    margin-bottom: 36px;
+    font-weight: 700;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.mission-img {
+    margin-bottom: 36px;
+    display: flex;
+    justify-content: center;
+}
+
+.section-mission {
+    --card-bg: #ffffff;
+    background: #f8f8f8;
+    display: flex;
+    justify-content: center;
+}
+
+.mission-intro-card .section-text,
+.mission-conclusion .section-text {
+    margin-bottom: 0;
+}
+
+.mission-intro-card {
+    margin-bottom: 24px;
+}
+
+.mission-items :global(.toggle-item + .toggle-item) {
+    margin-top: 1.5rem;
+}
+
+.mission-conclusion {
+    margin: 1.5rem 0 1rem;
+}
+</style>
